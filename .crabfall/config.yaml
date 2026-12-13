@@ -11,12 +11,14 @@ environments:
       max_rps: 2000
       max_vus: 500
       max_duration: 15m
-  # El servidor, detrás de Caddy con TLS. Para usarlo: poné el dominio en las dos líneas y sacá los
-  # comentarios. Límites bajos para empezar; subilos cuando sepas cuánto aguanta el VPS y tu conexión.
+  # El servidor, detrás de Caddy con TLS (se probó el 13/12/2026 en una máquina gratuita de Oracle
+  # Cloud, 1 OCPU ARM y 6 GB, compartida con otra aplicación). Para usarlo: poné tu dominio (sirve
+  # `market.<ip-con-guiones>.sslip.io`) en las dos líneas y sacá los comentarios. Límites bajos a
+  # propósito; subilos cuando sepas cuánto aguanta el servidor y tu conexión.
   # remote:
   #   base_url: https://market.example.com
   #   allowed_hosts: [market.example.com]
   #   limits:
-  #     max_rps: 200
-  #     max_vus: 100
-  #     max_duration: 10m
+  #     max_rps: 100
+  #     max_vus: 50
+  #     max_duration: 3m
